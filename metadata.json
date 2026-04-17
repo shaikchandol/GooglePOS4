@@ -1,0 +1,9 @@
+{
+  "name": "ApexOS: Modular Monolith Architect Portal",
+  "description": "Comprehensive architectural documentation and design system for a cloud-agnostic .NET Modular Monolith Retail POS with multi-tenancy. Includes diagrams, API contracts, and project structures.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

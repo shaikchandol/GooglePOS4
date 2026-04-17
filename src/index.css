@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --color-ms-blue: #005A9E;
+  --color-ms-bg: #F3F2F1;
+  --color-ms-card: #FFFFFF;
+  --color-ms-text-main: #323130;
+  --color-ms-text-sub: #605E5C;
+  --color-ms-border: #EDEBE9;
+  --color-ms-header: #FAF9F8;
+  --color-ms-green: #107C10;
+  --color-ms-purple: #5C2D91;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@layer base {
+  body {
+    @apply bg-ms-bg text-ms-text-main font-sans;
+  }
+}
+
